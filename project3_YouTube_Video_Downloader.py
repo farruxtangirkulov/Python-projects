@@ -80,3 +80,59 @@ if __name__ == '__main__':
         download_video(video_url, save_dir)
     else:
         print("Invalid save location.")
+
+
+"""
+IMPORTANT : IN ORDER TO RUN THIS PYTHON PROGRAM IN ANY OS(WINDOWS,LINUX AND MACOS) FOLLOW THE INSTRUCTIONS BELOW :
+
+
+Windows (PowerShell)
+----------------------------
+A. Install FFmpeg
+Method 1: Using Winget (recommended)
+
+Open PowerShell and execute:
+winget install --id Gyan.FFmpeg -e
+
+Restart PowerShell and verify:
+ffmpeg -version
+
+B. Install pytubefix library:
+
+py -m pip install pytubefix
+---------------------------------
+
+
+Linux (Ubuntu/Debian)
+--------------------------------
+A. Install FFmpeg
+
+Open the terminal:
+sudo apt update
+sudo apt install ffmpeg
+Verify:
+ffmpeg -version
+
+B. Install pytubefix library:
+
+python -m pip install pytubefix
+-----------------------------------
+
+
+macOS
+---------------------------------
+A. Install FFmpeg
+
+Open Terminal:
+brew install ffmpeg
+Verify:
+ffmpeg -version
+
+
+B. Install pytubefix library:
+
+python -m pip install pytubefix
+----------------------------------
+
+
+"""
